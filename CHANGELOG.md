@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.4.20] - 2026-11-30
+
 ### Changed
 
 - Shorter Marketplace description.
@@ -76,7 +78,8 @@
 - PrismTabs can be disabled or uninstalled without restarting the IDE, and tab colours clear the
   moment it is.
 
-[Unreleased]: https://github.com/prismtabs/prismtabs/compare/v1.4.19...HEAD
+[Unreleased]: https://github.com/prismtabs/prismtabs/compare/v1.4.20...HEAD
+[1.4.20]: https://github.com/prismtabs/prismtabs/compare/v1.4.19...v1.4.20
 [1.4.19]: https://github.com/prismtabs/prismtabs/compare/v1.4.18...v1.4.19
 [1.4.18]: https://github.com/prismtabs/prismtabs/compare/v1.4.17...v1.4.18
 [1.4.17]: https://github.com/prismtabs/prismtabs/compare/v1.4.16...v1.4.17
