@@ -213,6 +213,13 @@ tasks {
         useJUnitPlatform()
     }
 
+    // Always the signed zip; without one there is nothing to upload. By default publishPlugin takes
+    // the unsigned zip whenever signPlugin did no work in the same build: skipped for missing
+    // secrets, up to date, or restored from the build cache.
+    publishPlugin {
+        archiveFiles.setFrom(signPlugin.flatMap { it.signedArchiveFile })
+    }
+
     // Lists the releases verifyPlugin checks against, one per line; CI turns this into its
     // verify-plugin matrix. Matches pluginVerification.ides.select{} (see verifiedIdeType).
     printProductsReleases {
